@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_at": "2026-12-03T10:45:14Z",
+  "snapshot_at": "2026-12-04T10:41:18Z",
   "package": "claude-code-ultimate-guide-mcp",
   "public_version": "1.3.9",
   "package_created_at": "2026-02-28T20:06:29.210Z",
@@ -8,32 +8,33 @@
   "downloads": {
     "year_to_date": {
       "start": "2026-01-01",
-      "end": "2026-12-02",
-      "count": 15656
+      "end": "2026-12-03",
+      "count": 15994
     },
     "since_launch": {
       "start": "2026-02-28",
-      "end": "2026-12-02",
-      "count": 15656
+      "end": "2026-12-03",
+      "count": 15994
     },
     "last_30_days": {
-      "start": "2026-11-03",
-      "end": "2026-12-02",
-      "count": 2030
+      "start": "2026-11-04",
+      "end": "2026-12-03",
+      "count": 2329
     },
     "last_7_days": {
-      "start": "2026-11-26",
-      "end": "2026-12-02",
-      "count": 392
+      "start": "2026-11-27",
+      "end": "2026-12-03",
+      "count": 644
     },
     "distribution_period": "last_30_days",
-    "daily_median": 50.5,
-    "daily_mean": 67.7,
+    "daily_median": 53.0,
+    "daily_mean": 77.6,
     "daily_max": 394,
-    "daily_mad": 13.0,
+    "daily_mad": 15.0,
     "anomaly_threshold_mad": 6.0,
     "anomaly_dates": [
-      "2026-11-23"
+      "2026-11-23",
+      "2026-12-02"
     ],
     "daily_period": "year_to_date",
     "daily": [
@@ -1714,6 +1715,11 @@
       },
       {
         "day": "2026-12-02",
+        "downloads": 338,
+        "anomaly": true
+      },
+      {
+        "day": "2026-12-03",
         "downloads": 0,
         "anomaly": false
       }
